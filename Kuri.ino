@@ -620,15 +620,6 @@ void setup() {
     Serial.println(F("failed to start SSD1306 OLED"));
     while (1);
   }
-
-  delay(2000);         // wait two seconds for initializing
-  oled.clearDisplay(); // clear display
-
-  oled.setTextSize(1);         // set text size
-  oled.setTextColor(WHITE);    // set text color
-  oled.setCursor(0, 2);       // set position to display (x,y)
-  oled.println("Robotronix"); // set text
-  oled.display();  
   randomSeed(analogRead(A0));
 }
 
